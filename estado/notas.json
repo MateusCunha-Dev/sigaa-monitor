@@ -1,0 +1,63 @@
+{
+ "versao": 3,
+ "periodo": "2026.2",
+ "disciplinas": {
+  "FÍSICA APLICADA À ARQUITETURA": [
+   "205630c93f33f3d46e5d",
+   "210fe9975790b7d188cd",
+   "3624fb3825d6222511f0",
+   "374451cc98dec6247985",
+   "4e5861590b7d32fc26ac",
+   "b5cd0d30719566c3067a",
+   "c7d8f6640ad469594149",
+   "c9c4a98938ed460aa188",
+   "dfe4cf2de7cb4fa36ec3"
+  ],
+  "HISTÓRIA DA ARTE II": [
+   "2ce3931fce6f8cb8f85b",
+   "3005d66aacf37e3b7e02",
+   "7805f75512d9d446e937",
+   "7fece96f5ad5523554cf",
+   "8577f7d8c6b6bc5ab455",
+   "f1fdb51f3b25902ce7e0"
+  ],
+  "INSTALAÇÕES PREDIAIS III": [
+   "38d7bce2c8812bbc0fa3",
+   "45b4c61cc251578efff5",
+   "61effc381f6bb46cebdb",
+   "65411d87050a743b8219",
+   "90e754d1da566854ff99",
+   "d87d4c1d85c6f98c261d"
+  ],
+  "METODOLOGIA DA PESQUISA": [
+   "55562101a71fd5f70b16",
+   "872102f545977f8e2633",
+   "9fa2caeb7000acaddce9",
+   "a6d9e0d4d63a57fcc2de",
+   "f9c5f922529d9121aecb"
+  ],
+  "ORÇAMENTO E PLANEJAMENTO DE OBRA": [
+   "0134b6fd13e9a915034f",
+   "15902695552bf9f12b21",
+   "61a036a6b4d8d28148a5",
+   "a6db1db7b5e2b43dc6d0",
+   "bc5f8275776a9a0ccb92",
+   "f674be2e9457d2a9624d"
+  ],
+  "TEORIA URBANA II": [
+   "1b99dd83cef702f852b8",
+   "2112afaf04ae707f5e7b",
+   "4ce9362c300157d98d88",
+   "53964315f2d25b3e0aee",
+   "53f918a17c0ff47787a2",
+   "61e314ac6d1d8ccd2555",
+   "8275ca10c0357c79a833",
+   "900d9890e91b74388daa",
+   "b74b789d21459d35ef58",
+   "cecf42da455df42f7b8a",
+   "ee5a579546dc0ff5c589"
+  ]
+ },
+ "falhas_seguidas": 0,
+ "ultima_ok": "2026-12-07T17:36+00:00"
+}
