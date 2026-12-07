@@ -1,0 +1,89 @@
+{
+ "versao": 3,
+ "periodo": "2026.2",
+ "disciplinas": {
+  "BANCO DE DADOS I": [
+   "0be1415cfa850893b2df",
+   "6209b9e58273844c8f6d",
+   "6b037acef9c9f4fd1f27",
+   "8fb37a3f52f8c33a7e9c",
+   "a7134832b2f6011a3f68",
+   "e959420d324c01d7abe8"
+  ],
+  "CÁLCULO COM FUNÇÕES DE UMA VARIÁVEL REAL": [
+   "197ef883bc2e9f8c8139",
+   "336a37320f5ccd5c573c",
+   "802a4149f35b256b6113",
+   "a1fdc7cc6e15623629ae",
+   "c92fb1255cab2ee243e7"
+  ],
+  "CIRCUITOS ELÉTRICOS E ELETRÔNICA": [
+   "0c353abd39942bdb0cbe",
+   "4042287beb45d4678747",
+   "48dc832c6b1976957833",
+   "590032cf3e3f5ebbac76",
+   "61625d4b420e47a8f84f",
+   "6660c4471ad9d0ba75e0",
+   "9dc507ad633d0c3e5e0d",
+   "9f27a680d92bde8deb0c",
+   "a44c065a9e366e98cc69",
+   "a5908beca66c7a5d460a",
+   "c67c88c2fc08000e6bd7",
+   "c6bcd1d281274e5a2c94",
+   "c8f77dae10b6cb89b0c8",
+   "dacf4204504fe4ef5cdb",
+   "f78f74cc1d772ea473fc"
+  ],
+  "FUNDAMENTOS DE PROGRAMAÇÃO II": [
+   "4b57f1586458d5b7e437",
+   "5e62ab215228dee5d3d8",
+   "ac19349e5b63e8ad2dcf",
+   "b06bc628ae2780c981c6",
+   "f1061920c032d4250361"
+  ],
+  "GEOMETRIA ANALÍTICA E ÁLGEBRA LINEAR": [
+   "268d6410d5dd85faa17f",
+   "3c374c4a41ecd1f2e03d",
+   "3c79c0a25b8e740961e8",
+   "57c6551a926861de94f6",
+   "65bcf4221dd9dbea8cef",
+   "66923051ded02ae6a173",
+   "66fbbae2e3fa6b7e808b",
+   "68f55d3912902b8fbff7",
+   "83c9b2796a428554e4c6",
+   "a45ea3c102c9567b14d0",
+   "bf6790ea5a037c1739e3",
+   "ce1705280cb2ee0d6018",
+   "d90281356aecc6ec19ff",
+   "dbf0beafb6ddbf4d87cd",
+   "ee2f8a77e8d0147e224e",
+   "f5003122ca02f1e426df",
+   "f75dbeb8a60c1dd69eb3",
+   "f8246bd12cdc99e31526"
+  ],
+  "LABORATÓRIO DE FUNDAMENTOS DE PROGRAMAÇÃO II": [
+   "3db47c903cbaa2bce15c",
+   "56c90aa9c96e56216285",
+   "618ff635d2671b28523c",
+   "6836ec842e33932cdf0d",
+   "6f85a709cd6682ed27e1",
+   "8e9fd17193a350320d35"
+  ],
+  "MATEMÁTICA DISCRETA": [
+   "03448388ec6bc95ad306",
+   "499f1ddb1d96891d8c92",
+   "4ed06e3e929140a45255",
+   "52149331e396339b4ec4",
+   "53dab8261b110dfeb9fe",
+   "610474e94641faef6509",
+   "864dfd30354760add6a4",
+   "c3e35b105ec9a913b225"
+  ],
+  "REDES DE COMPUTADORES I": [
+   "58b598d5117ed667f7a6",
+   "9e64a040b5373cc55ca0"
+  ]
+ },
+ "falhas_seguidas": 0,
+ "ultima_ok": "2026-12-07T22:33+00:00"
+}
