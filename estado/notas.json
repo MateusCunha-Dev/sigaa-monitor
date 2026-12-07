@@ -1,3 +1,72 @@
 {
- "falhas_seguidas": 1
+ "versao": 3,
+ "periodo": "2026.2",
+ "disciplinas": {
+  "CIÊNCIA DE DADOS II": [
+   "12276ca5aab10825104d",
+   "425905e62e172bc122a5",
+   "611169fabf237623ef7a",
+   "880899c1ca0a14d41c7f",
+   "8bec4c389a20919392d5",
+   "e394ffd3ea2f6454524f",
+   "eec147f50f246577815c"
+  ],
+  "CIRCUITOS ELÉTRICOS E ELETRÔNICA": [
+   "05e2e96fd21f9119e12d",
+   "4042287beb45d4678747",
+   "590032cf3e3f5ebbac76",
+   "5c051d71247bb3ca4d98",
+   "5d7d58f98c80d5c39a9f",
+   "6660c4471ad9d0ba75e0",
+   "92a9a8f33dfe5a26d38b",
+   "9dc507ad633d0c3e5e0d",
+   "9f27a680d92bde8deb0c",
+   "9fbad31e54cd4ab42885",
+   "a5908beca66c7a5d460a",
+   "c6bcd1d281274e5a2c94",
+   "c8f77dae10b6cb89b0c8",
+   "d00eaf1a47b679dc41bf",
+   "f78f74cc1d772ea473fc"
+  ],
+  "CONTEXTO SOCIAL E PROFISSIONAL DA ENGENHARIA DE COMPUTAÇÃO": [
+   "3a58ec36a3fbba6fbdbe",
+   "44c2ee6221b6d938889a",
+   "4c961f1bbf0a9c7fd952",
+   "902fb4507bbf4014cb56",
+   "d451f6ce596ebf7f1749",
+   "d8d9ab609d9681eea013",
+   "f1d170512c7447aca52e"
+  ],
+  "CONTROLE DE SISTEMAS DINÂMICOS": [
+   "1f2bff1657244bedf4fd",
+   "3135d2d76937ff9e416a",
+   "a79df3387682de5bbae9",
+   "cbc30447afcd4650581d"
+  ],
+  "FÍSICA EXPERIMENTAL - MECÂNICA, OSCILAÇÕES, FLUIDOS E TERMODINÂMICA-(MOFT)": [
+   "0f5e7e9d17c65923f61f",
+   "1ad6d6f20aec457791c1",
+   "405a9148321a011aed37",
+   "4cd62c736af17c6fd34a",
+   "5c5ff1274a4c880de52c",
+   "64fd0a72ef90b7173f6f",
+   "760d441fa1e4c579f2d2",
+   "8853524d2553fa168349",
+   "c0301aaf8e779181e0c8",
+   "cf9da263672f0e58d2a3",
+   "e7b31eee9f0da37b9ca5",
+   "fef4876eba04c42e10e9"
+  ],
+  "LABORATÓRIO DE CONTROLE DE SISTEMAS DINÂMICOS": [
+   "11fb1894269d9a8868de",
+   "22350765e450f99beaa1",
+   "6290ad30655570560d9c",
+   "76e80eec37f52d23cf23",
+   "86e4aed765360f0556ea",
+   "cc3de84e3c44464e7455",
+   "d2e81a8b0380ca034e8d"
+  ]
+ },
+ "falhas_seguidas": 0,
+ "ultima_ok": "2026-12-07T19:08+00:00"
 }
