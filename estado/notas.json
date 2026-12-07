@@ -4,12 +4,12 @@
  "disciplinas": {
   "FÍSICA APLICADA À ARQUITETURA": [
    "205630c93f33f3d46e5d",
+   "208cfb69605061661c94",
    "210fe9975790b7d188cd",
    "3624fb3825d6222511f0",
-   "374451cc98dec6247985",
-   "4e5861590b7d32fc26ac",
+   "4209dc4ad2a834c2c2e0",
+   "7f8d2ee32b97b821b177",
    "b5cd0d30719566c3067a",
-   "c7d8f6640ad469594149",
    "c9c4a98938ed460aa188",
    "dfe4cf2de7cb4fa36ec3"
   ],
@@ -59,5 +59,5 @@
   ]
  },
  "falhas_seguidas": 0,
- "ultima_ok": "2026-12-07T17:36+00:00"
+ "ultima_ok": "2026-12-07T18:00+00:00"
 }
