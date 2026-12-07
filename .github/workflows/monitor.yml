@@ -53,7 +53,14 @@ jobs:
           git config user.name "sigaa-bot"
           git config user.email "actions@users.noreply.github.com"
           git add estado/ || true
-          git diff --cached --quiet || (git commit -m "estado $(date -u +%F_%H%M)" && git push)
+          git diff --cached --quiet && exit 0
+          git commit -m "estado $(date -u +%F_%H%M)"
+          # Se outra execução salvou antes, junta (o estado desta, mais novo, prevalece) e tenta de novo.
+          for i in 1 2 3; do
+            git push && exit 0
+            git pull --rebase -X theirs || exit 1
+          done
+          exit 1
 
       - name: Prints de depuração (só em falha)
         if: failure()
