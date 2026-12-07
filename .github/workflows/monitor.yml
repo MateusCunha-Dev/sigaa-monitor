@@ -1,11 +1,10 @@
 name: monitor-sigaa
 
 on:
-  schedule:
-    # A cada 30 min, nos minutos 07 e 37 (evita o pico do minuto 00).
-    # Obs.: o GitHub pode atrasar execuções agendadas alguns minutos.
-    - cron: "7,37 * * * *"
-  workflow_dispatch: {}   # botão "Run workflow" para testar na hora
+  # O agendamento interno do GitHub (schedule) não disparou neste repositório.
+  # Quem dispara a cada 30 min é o cron-job.org, via API (workflow_dispatch).
+  # Também serve para o botão "Run workflow" (teste na hora).
+  workflow_dispatch: {}
 
 permissions:
   contents: write          # para commitar estado/notas.json (só hashes)
