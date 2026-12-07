@@ -19,17 +19,20 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
           cache: pip
 
       - name: Dependências
+        timeout-minutes: 4
         run: |
           pip install -r requirements.txt
-          python -m playwright install --with-deps chromium
+          # O runner do GitHub já tem as libs de sistema do Chrome; "--with-deps"
+          # (apt-get) chegou a travar 10 min, então baixamos só o Chromium.
+          python -m playwright install chromium
 
       - name: Checar notas
         env:
