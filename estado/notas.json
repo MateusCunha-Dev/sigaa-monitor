@@ -41,26 +41,6 @@
    "b06bc628ae2780c981c6",
    "f1061920c032d4250361"
   ],
-  "GEOMETRIA ANALÍTICA E ÁLGEBRA LINEAR": [
-   "268d6410d5dd85faa17f",
-   "3c374c4a41ecd1f2e03d",
-   "3c79c0a25b8e740961e8",
-   "57c6551a926861de94f6",
-   "65bcf4221dd9dbea8cef",
-   "66923051ded02ae6a173",
-   "66fbbae2e3fa6b7e808b",
-   "68f55d3912902b8fbff7",
-   "83c9b2796a428554e4c6",
-   "a45ea3c102c9567b14d0",
-   "bf6790ea5a037c1739e3",
-   "ce1705280cb2ee0d6018",
-   "d90281356aecc6ec19ff",
-   "dbf0beafb6ddbf4d87cd",
-   "ee2f8a77e8d0147e224e",
-   "f5003122ca02f1e426df",
-   "f75dbeb8a60c1dd69eb3",
-   "f8246bd12cdc99e31526"
-  ],
   "LABORATÓRIO DE FUNDAMENTOS DE PROGRAMAÇÃO II": [
    "3db47c903cbaa2bce15c",
    "56c90aa9c96e56216285",
@@ -90,5 +70,5 @@
   ]
  },
  "falhas_seguidas": 0,
- "ultima_ok": "2026-12-14T20:00+00:00"
+ "ultima_ok": "2026-12-14T21:00+00:00"
 }
