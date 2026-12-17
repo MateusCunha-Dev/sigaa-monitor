@@ -2,13 +2,6 @@
  "versao": 3,
  "periodo": "2026.2",
  "disciplinas": {
-  "CÁLCULO COM FUNÇÕES DE UMA VARIÁVEL REAL": [
-   "197ef883bc2e9f8c8139",
-   "336a37320f5ccd5c573c",
-   "802a4149f35b256b6113",
-   "a1fdc7cc6e15623629ae",
-   "c92fb1255cab2ee243e7"
-  ],
   "CIRCUITOS ELÉTRICOS E ELETRÔNICA": [
    "0c353abd39942bdb0cbe",
    "4042287beb45d4678747",
@@ -53,5 +46,5 @@
   ]
  },
  "falhas_seguidas": 0,
- "ultima_ok": "2026-12-17T22:00+00:00"
+ "ultima_ok": "2026-12-17T23:00+00:00"
 }
