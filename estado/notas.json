@@ -2,15 +2,6 @@
  "versao": 3,
  "periodo": "2026.2",
  "disciplinas": {
-  "BANCO DE DADOS I": [
-   "0be1415cfa850893b2df",
-   "2694de0bd98847ca929d",
-   "3060e3e29fd1f1091253",
-   "6209b9e58273844c8f6d",
-   "8fb37a3f52f8c33a7e9c",
-   "a7134832b2f6011a3f68",
-   "e959420d324c01d7abe8"
-  ],
   "CÁLCULO COM FUNÇÕES DE UMA VARIÁVEL REAL": [
    "197ef883bc2e9f8c8139",
    "336a37320f5ccd5c573c",
@@ -61,5 +52,5 @@
   ]
  },
  "falhas_seguidas": 0,
- "ultima_ok": "2026-12-17T17:00+00:00"
+ "ultima_ok": "2026-12-17T18:01+00:00"
 }
